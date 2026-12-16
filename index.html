@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio d'Abel Kassim — étudiant en BTS SIO SLAM, à la découverte de projets numériques.">
+  <title>Abel Kassim — Projects of Code</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="dark-side">
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Retour à l'accueil"><span class="mini-heart">✦</span> AK <span class="wordmark-sub">/ PROJECTS OF CODE</span></a>
+    <nav aria-label="Navigation principale">
+      <a href="#projects">Les projets</a>
+      <a href="#profile">Mon journal</a>
+      <a href="#skills">Compétences</a>
+      <a href="veille.html">Veille techno</a>
+      <a href="#cv">Mon CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="side-switch" id="sideSwitch" type="button" aria-label="Basculer entre lumière et ténèbres"><span class="switch-icon">☼</span><span id="sideLabel">Lumière</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> UN VOYAGE À TRAVERS LE CODE <span></span></p>
+        <p class="hero-kicker">PORTFOLIO PERSONNEL</p>
+        <h1>ABEL <span>KASSIM</span></h1>
+        <div class="keyline"><i></i><span>✧</span><i></i></div>
+        <p class="hero-description">Chaque ligne de code est une clé qui ouvre la porte à de nouvelles possibilités.</p>
+        <p class="hero-role">Étudiant en BTS SIO · Option SLAM</p>
+        <div class="hero-actions">
+          <a class="discover-button" href="#projects"><span class="button-gem">✦</span> DÉCOUVRIR LES PROJETS <span class="button-arrow">↓</span></a>
+          <a class="discover-button discover-secondary" href="veille.html"><span class="button-gem">◈</span> VEILLE TECHNOLOGIQUE <span class="button-arrow">→</span></a>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>L'âme d'un enfant, le sérieux d'un adulte.</span><span>SCROLL TO EXPLORE</span><span>01 — ∞</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="profile">
+      <div class="section-heading"><p class="eyebrow">AVANT DE COMMENCER</p><h2>Un cœur, <em>deux chemins.</em></h2></div>
+      <div class="intro-grid">
+        <div class="intro-mark" aria-hidden="true"><div class="big-heart">♡</div><span>LIGHT<br> / DARK</span><i class="twilight-flare"></i></div>
+        <div class="intro-copy"><p>Bienvenue dans mon portfolio. Je suis <strong>Abel Kassim</strong>, étudiant en deuxième année de BTS SIO, option SLAM.</p><p>À travers ce portfolio, je vous invite à explorer les projets que j'ai réalisés pendant ma formation et mes expériences professionnelles. Chaque projet représente une réalisation, les défis rencontrés et les compétences mobilisées.</p><p class="muted">« La réussite ne vient pas du fait de ne jamais échouer, mais de savoir continuer malgré tout. »</p></div>
+      </div>
+    </section>
+
+    <section class="projects-section section-wrap" id="projects">
+      <div class="section-heading centered"><p class="eyebrow">LE CŒUR DES AVENTURES</p><h2>Les projets <em>à découvrir</em></h2><p class="section-lead">Chaque portail mène à un projet. Ouvrez un projet pour découvrir son histoire, ses objectifs et les compétences mobilisées.</p></div>
+      <div class="project-filter" role="group" aria-label="Filtrer les projets"><button class="filter active" data-filter="all">Tous les projets</button><button class="filter" data-filter="formation">Formation</button><button class="filter" data-filter="stage">Expérience professionnelle</button></div>
+      <div class="project-grid" id="projectGrid">
+        <button class="project-card" data-id="reservation" data-category="formation" style="--project-accent:#d9b66d;--project-image:radial-gradient(circle at 50% 35%,#7d653e,#29251e 62%,#111)">
+          <span class="project-number">PROJECT 01</span><span class="project-symbol">⌂</span><span class="project-title">M2L · Réservation de salles</span><span class="project-subtitle"></span>Maquette et Documentation Utilisateur<span class="project-enter">OUVRIR LE PROJET ↗</span>
+        </button>
+        <button class="project-card dark-project" data-id="ticketing" data-category="formation" style="--project-accent:#a99acb;--project-image:radial-gradient(circle at 50% 35%,#51436c,#211d30 62%,#0b0b12)">
+          <span class="project-number">PROJECT 02</span><span class="project-symbol">✥</span><span class="project-title">M2L · Réservation & ticketing</span><span class="project-subtitle"></span>Atelier de ticketing<span class="project-enter">OUVRIR LE PROJET ↗</span>
+        </button>
+        <button class="project-card" data-id="sql" data-category="formation" style="--project-accent:#74c6d1;--project-image:radial-gradient(circle at 50% 35%,#276575,#172a36 62%,#0b1017)">
+          <span class="project-number">PROJECT 03</span><span class="project-symbol">⌘</span><span class="project-title">M2L · Générateur SQL</span><span class="project-subtitle"></span>Application de génération de requêtes SQL<span class="project-enter">OUVRIR LE PROJET ↗</span>
+        </button>
+        <button class="project-card" data-id="jpo" data-category="formation" style="--project-accent:#d5a77d;--project-image:radial-gradient(circle at 50% 35%,#81543b,#33251f 62%,#110e0d)">
+          <span class="project-number">PROJECT 04</span><span class="project-symbol">✧</span><span class="project-title">M2L · Gestion des JPO</span><span class="project-subtitle"></span>Application de gestion des journées portes ouvertes<span class="project-enter">OUVRIR LE PROJET ↗</span>
+        </button>
+        <button class="project-card" data-id="website" data-category="formation" style="--project-accent:#e3c77d;--project-image:radial-gradient(circle at 50% 35%,#74613a,#302b20 62%,#100f0c)">
+          <span class="project-number">PROJECT 05</span><span class="project-symbol">◇</span><span class="project-title">M2L · Site vitrine statique</span><span class="project-subtitle"></span>Site web responsive<span class="project-enter">OUVRIR LE PROJET ↗</span>
+        </button>
+        <button class="project-card dark-project" data-id="renovation" data-category="stage" style="--project-accent:#9bbbd8;--project-image:radial-gradient(circle at 50% 35%,#3b607c,#1b2b3c 62%,#090f17)">
+          <span class="project-number">PROJECT 06</span><span class="project-symbol">✦</span><span class="project-title">Stage · Rénovation de pages web</span><span class="project-subtitle"></span>Modernisation de contenu web<span class="project-enter">OUVRIR LE PROJET ↗</span>
+        </button>
+      </div>
+      <p class="project-note">Les projets sont interactifs : sélectionnez un projet pour consulter sa fiche.</p>
+    </section>
+
+    <section class="skills-section section-wrap" id="skills">
+      <div class="section-heading"><p class="eyebrow">LES POUVOIRS ACQUIS · RÉFÉRENTIEL BTS SIO</p><h2>Mon arsenal <em>de compétences</em></h2><p class="section-lead">Compétences du bloc commun et de l'option SLAM mobilisées au cours de mes réalisations M2L et en milieu professionnel.</p></div>
+      <div class="skills-grid">
+        <article class="skill-panel">
+          <span class="skill-icon">⌂</span>
+          <h3>Gérer le patrimoine informatique</h3>
+          <p>Recensement des ressources numériques, exploitation des normes et référentiels, vérification des habilitations et continuité de service.</p>
+          <ul class="skill-list">
+            <li>Évaluation de maquettes selon les normes attendues (<em>M2L AP1.1</em>)</li>
+            <li>Mise en place du service d'inscription des ligues (<em>M2L AP2.2 JPO</em>)</li>
+          </ul>
+          <div class="skill-tags"><span>Normes & Maquettes</span><span>Référentiels</span><span>Gestion de service</span></div>
+        </article>
+
+        <article class="skill-panel">
+          <span class="skill-icon">✥</span>
+          <h3>Répondre aux incidents & demandes</h3>
+          <p>Collecte, suivi et orientation des demandes ; traitement des évolutions applicatives et résolution d'incidents.</p>
+          <ul class="skill-list">
+            <li>Prise en compte, affectation et résolution de tickets sous GitLab (<em>M2L AP1.2</em>)</li>
+            <li>Traitement automatique de requêtes (<em>M2L AP2.1 Générateur SQL</em>)</li>
+          </ul>
+          <div class="skill-tags"><span>GitLab</span><span>Ticketing</span><span>SQL</span><span>Maintenance</span></div>
+        </article>
+
+        <article class="skill-panel">
+          <span class="skill-icon">◇</span>
+          <h3>Développer la présence en ligne</h3>
+          <p>Valorisation de l'image de l'organisation sur le web et évolution de sites exploitant les données de l'entreprise.</p>
+          <ul class="skill-list">
+            <li>Développement d'un site vitrine statique responsive (<em>M2L AP2.3</em>)</li>
+            <li>Rénovation et modernisation de pages web d'ateliers (<em>Stage 1ère année</em>)</li>
+          </ul>
+          <div class="skill-tags"><span>HTML5 / CSS3</span><span>JavaScript</span><span>Responsive</span><span>UI / UX</span></div>
+        </article>
+
+        <article class="skill-panel">
+          <span class="skill-icon">⌘</span>
+          <h3>Travailler en mode projet</h3>
+          <p>Analyse des objectifs et des modalités d'organisation, planification des activités et suivi de l'avancement.</p>
+          <ul class="skill-list">
+            <li>Analyse des objectifs et organisation du projet ticketing (<em>M2L AP1.2</em>)</li>
+            <li>Planification des tâches via diagramme de Gantt (<em>Stage 1ère année</em>)</li>
+          </ul>
+          <div class="skill-tags"><span>Diagramme de Gantt</span><span>Planification</span><span>Travail d'équipe</span></div>
+        </article>
+
+        <article class="skill-panel">
+          <span class="skill-icon">✧</span>
+          <h3>Mettre à disposition un service</h3>
+          <p>Réalisation des tests d'intégration et d'acceptation, déploiement et accompagnement des utilisateurs finaux.</p>
+          <ul class="skill-list">
+            <li>Rédaction du manuel utilisateur pour la réservation de salles (<em>M2L AP1.1</em>)</li>
+            <li>Création d'infobulles et fenêtres pop-up interactives (<em>Stage</em>)</li>
+          </ul>
+          <div class="skill-tags"><span>Documentation</span><span>Tests</span><span>Accompagnement</span></div>
+        </article>
+
+        <article class="skill-panel">
+          <span class="skill-icon">◈</span>
+          <h3>Développement professionnel & Veille</h3>
+          <p>Mise en place d'un environnement d'apprentissage personnel, veille informationnelle et gestion de l'identité professionnelle.</p>
+          <ul class="skill-list">
+            <li>Veille technologique hebdomadaire sur le développement web (<em>Stage</em>)</li>
+            <li>Développement d'outils internes en PHP, SQL et C#</li>
+          </ul>
+          <div class="skill-tags"><span>PHP</span><span>MySQL</span><span>C#</span><span>Veille RSS</span></div>
+        </article>
+      </div>
+      <div class="skills-cta">
+        <a class="discover-button" href="veille.html"><span class="button-gem">◈</span> CONSULTER MA VEILLE TECHNOLOGIQUE <span class="button-arrow">→</span></a>
+      </div>
+    </section>
+
+    <section class="cv-section section-wrap" id="cv">
+      <div class="section-heading centered">
+        <p class="eyebrow">PARCOURS & EXPÉRIENCES</p>
+        <h2>Mon <em>Curriculum Vitae</em></h2>
+      </div>
+
+      <div class="cv-showcase">
+        <div class="cv-pdf-frame">
+          <iframe src="assets/CV-Abel-Kassim.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" title="Curriculum Vitae d'Abel Kassim"></iframe>
+        </div>
+
+        <div class="cv-actions">
+          <a class="discover-button" href="assets/CV-Abel-Kassim.pdf" download="CV-Abel-Kassim.pdf">
+            <span class="button-gem">↓</span> TÉLÉCHARGER MON CV (PDF)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="contact-inner"><p class="eyebrow">LA FIN D'UN PROJET, LE DÉBUT D'UN AUTRE</p><h2>Et si on écrivait <em>la suite ?</em></h2><p>Vous souhaitez échanger à propos de mon parcours ou de mes projets ? Contactez-moi.</p><a class="discover-button" href="mailto:TON-EMAIL@EXEMPLE.FR">ME CONTACTER <span class="button-arrow">↗</span></a><p class="contact-placeholder">Remplace cette adresse e-mail par la tienne.</p></div></section>
+  </main>
+  <footer><span>ABEL KASSIM</span><span>« MAY YOUR HEART BE YOUR GUIDING KEY »</span><span>PORTFOLIO · 2026</span></footer>
+
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" id="dialogClose" aria-label="Fermer">×</button>
+    <p class="eyebrow" id="dialogNumber">PROJECT 01</p><h2 id="dialogTitle">Nom du projet</h2><p class="dialog-subtitle" id="dialogSubtitle"></p>
+    <div class="dialog-divider">✧</div><p class="dialog-description" id="dialogDescription"></p>
+    <div class="dialog-columns"><div><h3>Objectif</h3><p id="dialogObjective"></p></div><div><h3>Ressources</h3><p id="dialogResources"></p></div></div>
+    <figure class="resource-example resource-gallery" id="resourceExample" hidden>
+      <div class="gallery-grid">
+        <img src="assets/Maquette1.png" alt="Maquette : écran de connexion">
+        <img src="assets/Maquette2.png" alt="Maquette : page d'accueil">
+        <img src="assets/Maquette3.png" alt="Maquette : liste des salles">
+      </div>
+      <figcaption>
+        <strong>MAQUETTE · APERÇU DES ÉCRANS (CLIQUEZ SUR UNE IMAGE POUR AGRANDIR)</strong>
+      </figcaption>
+    </figure>
+    <figure class="resource-example resource-gallery" id="ticketingGallery" hidden>
+      <div class="gallery-grid">
+        <img src="assets/ap12-equipements.png" alt="Application C# WinForms (AP 1.2) : Gestion des équipements">
+        <img src="assets/ap12-disponibilites.png" alt="Application C# WinForms (AP 1.2) : Recherche des disponibilités">
+        <img src="assets/ap12-statistiques.png" alt="Application C# WinForms (AP 1.2) : Statistiques par type de salles">
+      </div>
+      <figcaption>
+        <strong>APPLICATION C# WINFORMS · CAPTURES AP 1.2 (CLIQUEZ SUR UNE IMAGE POUR AGRANDIR)</strong>
+      </figcaption>
+    </figure>
+    <figure class="resource-example resource-video" id="sqlVideo" hidden>
+      <video controls preload="metadata" playsinline poster="assets/demo-generateur-sql-poster.jpg">
+        <source src="assets/demo-generateur-sql.mp4" type="video/mp4">
+        Votre navigateur ne peut pas lire cette vidéo.
+        <a href="assets/demo-generateur-sql.mp4">Télécharger la vidéo de démonstration</a>
+      </video>
+      <figcaption>
+        <strong>VIDÉO DE DÉMONSTRATION · GÉNÉRATEUR SQL</strong>
+        <span>Animation reconstituée à partir du code de l'application : sélection d'un dossier, lecture d'un fichier .txt, génération des requêtes INSERT et sauvegarde en .sql.</span>
+      </figcaption>
+    </figure>
+    <figure class="resource-example resource-video" id="jpoVideo" hidden>
+      <video controls preload="metadata" playsinline poster="assets/demo-jpo-poster.jpg">
+        <source src="assets/demo-jpo.mp4" type="video/mp4">
+        Votre navigateur ne peut pas lire cette vidéo.
+        <a href="assets/demo-jpo.mp4">Télécharger la vidéo de démonstration</a>
+      </video>
+      <figcaption>
+        <strong>VIDÉO DE DÉMONSTRATION · GESTION DES JPO</strong>
+        <span>Animation reconstituée à partir du code de l'application : enregistrement et inscription des ligues (stand, équipements), enregistrement des membres avec contrôle des saisies, inscription des membres à un créneau et à une activité.</span>
+      </figcaption>
+    </figure>
+    <figure class="resource-example resource-video" id="websiteVideo" hidden>
+      <video controls preload="metadata" playsinline poster="assets/demo-site-vitrine-poster.jpg">
+        <source src="assets/demo-site-vitrine.mp4" type="video/mp4">
+        Votre navigateur ne peut pas lire cette vidéo.
+        <a href="assets/demo-site-vitrine.mp4">Télécharger la vidéo de démonstration</a>
+      </video>
+      <figcaption>
+        <strong>VIDÉO DE DÉMONSTRATION · SITE VITRINE STATIQUE</strong>
+        <span>Vidéo générée à partir du code du site : page d'accueil et menu de navigation, page Services, page Locaux, page Ligues, puis pied de page. Aperçu du code HTML5 et de la feuille de style CSS.</span>
+      </figcaption>
+    </figure>
+    <div class="doc-block" id="docBlock" hidden>
+  <div>
+    <strong>MANUEL UTILISATEUR</strong>
+    <span>Guide de prise en main de l'application (PDF)</span>
+  </div>
+  <div class="doc-actions">
+    <a class="doc-button" href="assets/Manuel-Utilisateur.pdf" target="_blank" rel="noopener">Consulter ↗</a>
+    <a class="doc-button" href="assets/Manuel-Utilisateur.pdf" download>Télécharger ↓</a>
+  </div>
+</div>
+    <p class="dialog-hint">Les informations entre crochets sont à personnaliser avec tes réalisations exactes.</p>
+  </dialog>
+</body>
+</html>

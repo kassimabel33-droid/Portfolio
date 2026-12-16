@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Veille technologique d'Abel Kassim — Suivi d'actualités web, SQL, GitLab et développement applicatif en BTS SIO SLAM.">
+  <title>Veille Technologique — Abel Kassim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="dark-side">
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="index.html" aria-label="Retour à l'accueil"><span class="mini-heart">✦</span> AK <span class="wordmark-sub">/ PROJECTS OF CODE</span></a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html#projects">Les projets</a>
+      <a href="index.html#profile">Mon journal</a>
+      <a href="index.html#skills">Compétences</a>
+      <a href="veille.html" class="nav-active">Veille techno</a>
+      <a href="index.html#cv">Mon CV</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <button class="side-switch" id="sideSwitch" type="button" aria-label="Basculer entre lumière et ténèbres"><span class="switch-icon">☼</span><span id="sideLabel">Lumière</span></button>
+  </header>
+
+  <main>
+    <section class="veille-hero section-wrap">
+      <div class="section-heading centered">
+        <p class="eyebrow">LA TOUR DES SOUVENIRS · BTS SIO SLAM</p>
+        <h1>Veille <em>Technologique</em></h1>
+        <div class="keyline"><i></i><span>✧</span><i></i></div>
+        <p class="section-lead veille-intro">Suivi régulier des évolutions du développement web, des bases de données SQL, de la gestion de version GitLab et de l'ergonomie d'interface, en lien direct avec mes projets M2L et mes réalisations en stage.</p>
+      </div>
+
+      <div class="veille-method-bar">
+        <div class="method-pill"><span>Outils :</span> Flux RSS (Inoreader) · Documentation officielle · Blogs tech</div>
+        <div class="method-pill"><span>Thèmes :</span> Web Front-End · SQL &amp; Données · GitLab &amp; DevOps · Sécurité</div>
+      </div>
+
+      <div class="project-filter" role="group" aria-label="Filtrer les articles de veille">
+        <button class="filter active" data-veille-filter="all">Toutes les entrées</button>
+        <button class="filter" data-veille-filter="web">Développement Web &amp; UI</button>
+        <button class="filter" data-veille-filter="sql">SQL &amp; Bases de données</button>
+        <button class="filter" data-veille-filter="gitlab">GitLab &amp; Mode Projet</button>
+        <button class="filter" data-veille-filter="secu">Sécurité &amp; Bonnes pratiques</button>
+      </div>
+
+      <div class="veille-list" id="veilleList">
+        <article class="veille-item" data-theme="web">
+          <div class="veille-meta">
+            <time datetime="2026-11-18T14:30">18/11/2026 · 14h30</time>
+            <span class="veille-source">Source : MDN Web Docs / Alsacréations</span>
+            <span class="veille-project-badge">Lien projet : Stage · Rénovation de pages web</span>
+          </div>
+          <h2>Les modales natives HTML5 avec l'élément &lt;dialog&gt; et l'accessibilité clavier</h2>
+          <p>Découverte des améliorations récentes autour de la balise native <code>&lt;dialog&gt;</code> et de la gestion du focus. Une approche directement applicable pour remplacer les fenêtres pop-up JavaScript complexes et garantir une navigation fluide lors de la modernisation de pages web.</p>
+          <div class="veille-footer">
+            <span class="veille-tag">HTML5 / CSS3</span>
+            <a href="https://developer.mozilla.org/fr/docs/Web/HTML/Element/dialog" target="_blank" rel="noopener">Consulter la source ↗</a>
+          </div>
+        </article>
+
+        <article class="veille-item" data-theme="sql">
+          <div class="veille-meta">
+            <time datetime="2026-10-29T09:15">29/10/2026 · 09h15</time>
+            <span class="veille-source">Source : Développez.com — Rubrique SGBD &amp; SQL</span>
+            <span class="veille-project-badge">Lien projet : M2L AP2.1 · Générateur SQL</span>
+          </div>
+          <h2>Optimisation des requêtes SQL générées dynamiquement et prévention des injections</h2>
+          <p>Analyse des bonnes pratiques pour structurer un générateur de requêtes SQL : séparation stricte entre la structure de la requête et les paramètres saisis par l'utilisateur via les requêtes préparées (PDO), ainsi que l'indexation des colonnes fréquemment filtrées.</p>
+          <div class="veille-footer">
+            <span class="veille-tag">SQL / MySQL</span>
+            <a href="https://sql.developpez.com/" target="_blank" rel="noopener">Consulter la source ↗</a>
+          </div>
+        </article>
+
+        <article class="veille-item" data-theme="gitlab">
+          <div class="veille-meta">
+            <time datetime="2026-10-06T16:45">06/10/2026 · 16h45</time>
+            <span class="veille-source">Source : Blog Zenika / Documentation GitLab</span>
+            <span class="veille-project-badge">Lien projet : M2L AP1.2 · Réservation &amp; Ticketing</span>
+          </div>
+          <h2>Structurer le suivi des tickets et les revues de code avec GitLab Issues &amp; Boards</h2>
+          <p>Retour d'expérience sur l'organisation d'un flux de ticketing en équipe : utilisation des labels de priorité, liaison automatique entre les branches de correction et les tickets ouverts, et suivi de l'avancement sur un tableau Kanban.</p>
+          <div class="veille-footer">
+            <span class="veille-tag">GitLab · Gestion de projet</span>
+            <a href="https://about.gitlab.com/blog/" target="_blank" rel="noopener">Consulter la source ↗</a>
+          </div>
+        </article>
+
+        <article class="veille-item" data-theme="web">
+          <div class="veille-meta">
+            <time datetime="2026-09-14T11:20">14/09/2026 · 11h20</time>
+            <span class="veille-source">Source : CSS-Tricks / Smashing Magazine</span>
+            <span class="veille-project-badge">Lien projet : M2L AP2.3 · Site vitrine statique</span>
+          </div>
+          <h2>CSS Grid moderne et conteneurs fluides pour des interfaces responsives sans framework</h2>
+          <p>Étude des fonctions CSS <code>clamp()</code>, <code>min()</code> et des grilles adaptatives <code>auto-fit</code> permettant d'obtenir un affichage cohérent sur ordinateur, tablette et mobile tout en conservant un code léger et maintenable.</p>
+          <div class="veille-footer">
+            <span class="veille-tag">CSS Responsive</span>
+            <a href="https://www.smashingmagazine.com/category/css" target="_blank" rel="noopener">Consulter la source ↗</a>
+          </div>
+        </article>
+
+        <article class="veille-item" data-theme="secu">
+          <div class="veille-meta">
+            <time datetime="2026-06-19T15:10">19/06/2026 · 15h10</time>
+            <span class="veille-source">Source : ANSSI / Le Monde Informatique</span>
+            <span class="veille-project-badge">Lien projet : M2L AP2.2 · Gestion des JPO</span>
+          </div>
+          <h2>Validation des formulaires d'inscription en ligne et protection des données (RGPD)</h2>
+          <p>Veille sur les recommandations de sécurité applicative appliquées aux portails d'inscription : contrôle des entrées côté client et côté serveur, limitation de la collecte aux données strictement nécessaires et gestion des droits d'accès.</p>
+          <div class="veille-footer">
+            <span class="veille-tag">Sécurité Web &amp; RGPD</span>
+            <a href="https://www.lemondeinformatique.fr/securite-informatique-3.html" target="_blank" rel="noopener">Consulter la source ↗</a>
+          </div>
+        </article>
+
+        <article class="veille-item" data-theme="web">
+          <div class="veille-meta">
+            <time datetime="2026-05-22T10:05">22/05/2026 · 10h05</time>
+            <span class="veille-source">Source : Magazine Programmez! / Octo Talks</span>
+            <span class="veille-project-badge">Lien projet : M2L AP1.1 · Réservation de salles</span>
+          </div>
+          <h2>Conception de maquettes ergonomiques et critères d'évaluation d'interface utilisateur</h2>
+          <p>Synthèse des règles d'ergonomie web (hiérarchie visuelle, contraste, lisibilité des plannings et clarté des retours utilisateurs) mobilisées lors de l'évaluation de maquettes et de la rédaction d'un manuel utilisateur.</p>
+          <div class="veille-footer">
+            <span class="veille-tag">Ergonomie &amp; Maquettage</span>
+            <a href="https://www.programmez.com/" target="_blank" rel="noopener">Consulter la source ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="veille-back-wrap">
+        <a class="discover-button" href="index.html"><span class="button-arrow">←</span> RETOUR AU PORTFOLIO</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>ABEL KASSIM</span><span>« MAY YOUR HEART BE YOUR GUIDING KEY »</span><span>VEILLE TECHNOLOGIQUE · 2026</span></footer>
+</body>
+</html>
